@@ -1,0 +1,10 @@
+build/
+out/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+CMakeUserPresets.json
